@@ -1,0 +1,36 @@
+/* AGLS look for the course player: the same fonts and colours as agls.uk.
+   Red stays for clinical warnings and wrong answers; teal is the brand accent. */
+@font-face{font-family:"Fraunces";src:url(assets/fonts/fraunces-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(assets/fonts/source-sans-3-latin-400-normal.woff2) format("woff2");font-weight:300 400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(assets/fonts/source-sans-3-latin-600-normal.woff2) format("woff2");font-weight:500 800;font-display:swap}
+
+:root{--ink:#1e3a36;--muted:#4f625c;--soft:#7d8c87;--line:#ece6da;--line2:#ddd5c6;--accent:#1a6c63;--accent-d:#0f5b54;--sun:#e3ab4d}
+html,body{background:#faf6ee}
+body{font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h1.md,h2,.panel .t{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}
+h1{font-weight:500;font-size:32px;line-height:1.1}
+h1.md{font-weight:500;font-size:27px}
+h2{font-weight:500}
+.body{color:#4f625c}
+a{color:var(--accent)}a:hover{color:var(--accent-d)}
+:focus-visible{outline-color:var(--accent)}
+.eyebrow{color:var(--accent)}
+.btn{background:var(--accent)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line2)}
+.track i{background:var(--accent)}
+.icon-btn:hover{background:#f3eee4}
+.bar .brand b{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--accent);letter-spacing:.02em}
+@media (min-width:600px){.app{box-shadow:0 20px 60px rgba(30,58,54,.10)}}
+
+html.dark{--ink:#e8efec;--muted:#b9c6c1;--soft:#8fa09a;--line:#28332f;--line2:#34413c;--accent:#6cc2b1;--accent-d:#8fd4c6}
+html.dark,html.dark body{background:#111816}
+html.dark .btn{background:var(--accent);color:#0f1b18}
+html.dark .btn.ghost{background:transparent;color:var(--ink)}
+html.dark .icon-btn:hover{background:#1c2623}
+
+/* the brand label in red was Simdia's; AGLS uses teal. Red stays for warnings. */
+.eyebrow.red{color:var(--accent)}
+/* sign-in screen */
+.signin-logo{width:min(240px,62%);height:auto;margin:4px 0 14px}
+.app .signin{max-width:760px;width:100%;margin-inline:auto}
+html.dark .signin-logo{background:#faf6ee;border-radius:16px;padding:10px 14px}
